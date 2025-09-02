@@ -1,0 +1,12 @@
+.phoneIn{
+font-size: 1.2em;
+}
+
+.section{
+min-height: 150px;
+
+}
+.section input{
+  width: clamp(200px,60%,400px);
+
+}

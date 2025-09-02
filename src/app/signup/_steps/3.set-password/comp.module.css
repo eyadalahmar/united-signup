@@ -1,0 +1,140 @@
+.passWrapper ::placeholder{
+    font-size: 2em;
+
+    height: 18px;
+}
+.passWrapper input{
+    all:unset;
+    border-radius: 0;
+    outline: none;
+background-color: transparent;
+    padding: 0;
+    display: inline;
+    border: none;
+    width: 100%;
+    height: var(--input-box-height);
+}
+.passWrapper{
+    display: flex;
+    border-radius: var(--input-box-border-radius);
+    padding:0 0.65rem 0 1rem;
+  font-size: small;
+  border: 1px #dcdcdc solid;
+  width: clamp(200px,74%,400px);
+  transition: ease-in-out 0.2s;
+}
+.sc{
+display: block;
+opacity: 0;
+border: black 1px solid;
+border-radius: 10px;
+padding: 0.5rem;
+background-color: #1142b2;
+width: 100px;
+font-size: xx-small !important;
+position: absolute;
+word-break:normal;
+word-wrap: break-word;
+color: white;
+bottom: 125px;
+left: 140px;
+transition: opacity 0.2s;
+}
+.scHelp{
+position: absolute;
+    width:  16px;
+    margin-inline-start: 0.5rem; 
+    height:min-content;
+}
+
+
+.scHelp:hover+.sc{
+opacity: 1;
+}
+
+.passList ::marker{
+content: '-';
+}
+.passList{
+    
+    margin-inline-start: 0.7rem;
+}
+.check::marker{
+    content: '✓';
+    color: #2cbf22;
+    font-weight:900;
+}
+
+.invalid{
+    color: #e53935;
+}
+
+.invalid::marker{
+    content: '✗';
+    color: #e53935;
+    font-weight:900;
+}
+
+.passwordVisibilityIcon{
+     display: inline;
+     justify-self: center;
+     align-self: center;
+     height: 100%;
+     margin: auto;
+}
+.passwordVisibilityButton{
+    /* display: flex; */
+    /* justify-content: center; */
+    background-color: transparent;
+    border: none;
+}
+
+.passArticle{
+    margin-block-end: 1.5rem;
+    margin-inline-start: 1rem;
+}
+.confirmPasswordNote{   
+  padding: 0;
+  position: relative;
+  margin-block-start: 0.2rem;
+  margin-block-end: 0.4rem;  
+  margin-inline:1rem;
+}
+
+
+
+.passWrapper.matches:is(:not(:focus), :focus-within) {
+
+    border-color:#2cbf22 ;
+
+}
+
+.passWrapper.matches:hover {
+  box-shadow: 0 0 1px #2cbf22;
+  border-color: #0d0;
+
+}
+.confirmPasswordNote.matches{
+    color: #2cbf22;
+
+}
+
+.passWrapper.doesntMatches:is(:not(:focus), :focus-within) {
+  border-color: #e53935;
+
+}
+
+.passWrapper.doesntMatches:hover {
+  box-shadow: 0 0 1px #e53935;
+  border-color: red;
+
+}
+.confirmPasswordNote.doesntMatches{
+    color: #e53935;
+
+}
+
+.confirmPasswordNote:empty::before{
+    content: '.';
+    visibility: hidden;
+}
