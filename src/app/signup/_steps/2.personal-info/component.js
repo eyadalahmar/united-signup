@@ -237,7 +237,7 @@ return (   <>
                 id="citizenship"
                 type="text"
                 value={formData.citizenship}
-                list='countries'
+                list='countries-citizenship'
                 placeholder="Select or type to search"
                 className={`${styles.countryIn} ${formDataError.citizenshipErr ? globals.inputError : ''}`}
                 onChange={handleFormChanges}
