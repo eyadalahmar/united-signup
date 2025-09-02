@@ -35,7 +35,7 @@ export default function SetPassword({ setS }) {
 
   const handleNextClick = (e) => {
     e.preventDefault()
-    if(confirmPasswordInfo.className==styles.matches||(passwordInfo.value==confirmPasswordInfo.value)){
+    if(confirmPasswordInfo.className==styles.matches||(passwordInfo.value==confirmPasswordInfo.value&&passwordInfo.value.length>=8)){
 localStorage.setItem('password',passwordInfo.value)
 localStorage.setItem('confirmPassword',confirmPasswordInfo.value)
 setS(4)

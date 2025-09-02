@@ -32,10 +32,7 @@ try {
 
 
          e.target.setAttribute('disabled','true')
-        // const res = await axios.post('/api/PostAPI', data);
-
-    //   const dataa = await res.json();
-    //   console.log(dataa);
+       
          setDS(true)
     } catch (err) {
           setServerSideError((err.message + (err.response.data.error!==err.message? ' || ' + err.response.data.message:'')) || 'A server error occurred');
